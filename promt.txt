@@ -1,0 +1,23 @@
+buatkan saya issue.md yang berisi perencanaan (planning) untuk nanti di implementasikan oleh junior programmer atau model Ai yang lebih murah
+
+isi dari perencanaan sebagai berikut :
+
+List Menu Navbar : 
+    - Home
+    - Profil
+    - Guru
+    - Anggota
+    - Gallery
+
+Halaman Hero :
+buatkan saya Halaman Utama setelah loading selesai,
+Halaman tersebut memperlihatkan : 
+ - Foto Kelas XI Kartini 8 ( foto akan di letakan di tengah bergerak secara acak secara perlahan)
+ - di tengah foto ada teks seperti ini : "XI Kartini 8 "
+ - di bawah teks XI Kartini 8 ada tulisan : " Welcome to in Website XI Kartini 8 " 
+
+pastikan planning nya tidak low level dan usahakan se high level mungkin tetapi bisa di implementasikan dengan baik oleh junior programmer atau model ai yang lebih murah
+
+- menggunakan react bits components : 
+    - teks XI Kartini 8 : https://www.reactbits.dev/text-animations/true-focus
+    - teks Welcome to in Website XI Kartini 8 :  https://www.reactbits.dev/text-animations/text-type
