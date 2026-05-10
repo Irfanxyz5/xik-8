@@ -1,0 +1,26 @@
+buatkan saya issue.md yang berisi perencanaan (planning) untuk nanti di implementasikan oleh junior programmer atau model Ai yang lebih murah
+
+isi dari perencanaan sebagai berikut :
+
+menggunakan npm package
+
+dependencies : 
+-  nextjs
+-  react
+-  react-dom
+-  tailwindcss
+-  gsap
+-  @supabase/supabase-js
+-  dan lain lain yang dibutuhkan kedepannya untuk project ini 
+
+buatkan animasi login saat ingin masuk ke halaman website dengan menampilakn animasi loading Welcome To XI Kartini 8 di bawah nya teks ada loading bar warna hitam dari kiri ke kanan muncul teks dan loading bar bergerak untuk memuat halaman website 
+
+pastikan planning nya tidak low level dan usahakan se high level mungkin tetapi bisa di implementasikan dengan baik oleh junior programmer atau model ai yang lebih murah
+
+- menggunakan react bits components
+    - cursor : https://www.reactbits.dev/tools/background-studio?bg=splash-cursor&RAINBOW_MODE=true
+- Tema : 
+    - background : putih ( #ffffff )
+    - warna font : hitam ( #0f172b )
+    - font judul : Montserrat
+    - font Body : Lato atau Open Sans
